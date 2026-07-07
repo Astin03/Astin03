@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there, I'm Justine 👋
 
-<!--
-**Astin03/Astin03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+I'm a **Full-Stack Developer** from the Philippines who enjoys building web applications, automation tools, and server infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I love creating software that solves real-world problems, from business management systems to logistics platforms and cloud deployments.
+
+---
+
+## 🛠️ Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=au,aws,autocad,azure,bash,blender,c,cs,cpp,cloudflare,css,androidstudio,discordjs,django,dotnet,figma,firebase,flutter,github,git,gcp,gitlab,gmail,html,illustrator,js,linux,lua,mysql,nextjs,nginx,npm,nuxtjs,photoshop,postman,premiere,py,redis,robloxstudio,sketchup,ts,vite,visualstudio,vscode,vue,xd&perline=9" />
+</p>
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/astin03
+* Website: https://astin.ph
+* Portfolio: https://portfolio.astin.ph
+* Contact: info@astin.ph
+
+- My Other Brands
+* Wonder Protect: https://wonderprotect.net
+* Astin Print PH: https://print.astin.ph
+---
+
+> *"Keep building. Keep learning. Keep shipping."* 🚀
