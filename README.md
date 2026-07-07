@@ -23,7 +23,7 @@ I love creating software that solves real-world problems, from business manageme
 * Portfolio: https://portfolio.astin.ph
 * Contact: info@astin.ph
 
-- My Other Brands
+> * My Other Brands
 * Wonder Protect: https://wonderprotect.net
 * Astin Print PH: https://print.astin.ph
 ---
