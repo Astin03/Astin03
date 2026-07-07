@@ -11,7 +11,7 @@ I love creating software that solves real-world problems, from business manageme
 ## 🛠️ Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=au,aws,autocad,azure,bash,blender,c,cs,cpp,cloudflare,css,androidstudio,discordjs,django,dotnet,figma,firebase,flutter,github,git,gcp,gitlab,gmail,html,illustrator,js,linux,lua,mysql,nextjs,nginx,npm,nuxtjs,photoshop,postman,premiere,py,redis,robloxstudio,sketchup,ts,vite,visualstudio,vscode,vue,xd&perline=9" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,livewire,react,nextjs,vue,vite,tailwind,bootstrap,nodejs,express,npm,typescript,javascript,python,mysql,postgres,redis,mongodb,docker,kubernetes,linux,ubuntu,nginx,git,github,githubactions,cloudflare,postman,bash,au,aws,autocad,azure,bash,blender,c,cs,cpp,cloudflare,css,androidstudio,discordjs,django,dotnet,figma,firebase,flutter,github,git,gcp,gitlab,gmail,html,illustrator,js,linux,lua,mysql,nextjs,nginx,npm,nuxtjs,photoshop,postman,premiere,py,redis,robloxstudio,sketchup,ts,vite,visualstudio,vscode,vue,xd&perline=9" />
 </p>
 
 ---
