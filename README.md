@@ -18,9 +18,9 @@ I love creating software that solves real-world problems, from business manageme
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/astin03
+* GitHub: https://github.com/Astin03
 * Website: https://astin.ph
-* Portfolio: https://portfolio.astin.ph
+* Portfolio: https://justinetabunan.astin.ph
 * Contact: info@astin.ph
 
 > * My Other Brands
